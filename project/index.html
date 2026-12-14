@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dynamic Quote Generator</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <div class="card">
+      <div class="badge" id="category-badge">Wisdom</div>
+      <h1 class="title">Dynamic Quote Generator</h1>
+
+      <div class="quote-box" id="quote-box">
+        <span class="quote-mark">“</span>
+        <p id="quote">Honesty is the Best Policy</p>
+        <span class="author" id="author">— Benjamin Franklin</span>
+      </div>
+
+      <div class="actions">
+        <button id="new-quote-btn" type="button" class="primary">New Quote</button>
+        <button id="copy-btn" type="button" class="secondary">Copy</button>
+        <button id="auto-btn" type="button" class="secondary">Auto: Off</button>
+      </div>
+
+      <div class="add-section">
+        <label for="custom-quote-input" class="control-label">Add your own quote:</label>
+        <div class="input-group">
+          <input type="text" id="custom-quote-input" placeholder="Enter quote..." />
+          <input type="text" id="custom-author-input" placeholder="Author (optional)" />
+          <button id="add-btn" type="button">Add</button>
+        </div>
+        <p class="status-text" id="status-text"></p>
+      </div>
+    </div>
+  </main>
+
+  <script src="pro.js"></script>
+</body>
+</html>
